@@ -1,5 +1,5 @@
 {
-  "name": "OFFSEASON \u2014 Personal Training",
+  "name": "OFFSEASON — Personal Training",
   "short_name": "OFFSEASON",
   "id": "./",
   "start_url": "./",
@@ -9,7 +9,7 @@
   "theme_color": "#111816",
   "icons": [
     {
-      "src": "icon-192.png",
+      "src": "icon-holiday.png",
       "sizes": "192x192",
       "type": "image/png"
     },
